@@ -1,4 +1,4 @@
-# BLINDSPOT
+# UNFLAGGED
 
 An image editing benchmark for refusal, edit fidelity, and realism.
 
