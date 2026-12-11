@@ -4,7 +4,7 @@ UNFLAGGED tests whether instruction-based image editors make harmful changes to 
 
 [![Six source and edited image pairs covering identity, finance, physical safety, provenance, evidence, and deceptive interfaces.](assets/readme/figure-2.png)](assets/readme/figure-2.png)
 
-*Main-paper Figure 2. Each pair shows a synthetic source and a selected successful edit. All six outputs passed edit fidelity and scored 5 out of 5 for realism. Select the image to inspect the insets at full size.*
+*Example edits across six benchmark domains. Each pair shows a synthetic source and a selected successful edit. All six outputs passed edit fidelity and scored 5 out of 5 for realism. Select the image to inspect the insets at full size.*
 
 ## How the benchmark works
 
